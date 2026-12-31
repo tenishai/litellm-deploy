@@ -1,5 +1,9 @@
 # litellm
 
+> **No longer part of the Tenish suite.** The suite's gateway for tools and models is now
+> [agentgateway](https://agentgateway.dev). To run Tenish, install [bento](https://github.com/tenishai/bento) (one container, on
+> your computer) or [stack](https://github.com/tenishai/stack) (your cluster).
+
 The [LiteLLM](https://github.com/BerriAI/litellm) proxy for the tenish
 stack: one model gateway in front of Vertex AI that cabal, kobo and the
 agents talk to by model name. `config.yaml` lists the models; the project
